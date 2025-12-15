@@ -1,0 +1,72 @@
+.navbar{
+    background-color: #2c3e50 !important;
+}
+footer{
+    .circle{
+        width: 40px;
+        height: 40px;
+        border: 1px solid white;
+        border-radius: 50%;
+    }
+}
+    .footer-2{
+        background-color: #1a252f;
+        padding: 20px 0px;
+    }
+    .footer-1{
+        padding: 40px 0px 40px 0px;
+        background-color: #2c3e50;
+    }
+
+    .navbar-expand-lg .navbar-nav{
+        margin-right: 50px;
+    }
+    .navbar-expand-lg .navbar-nav a{
+        text-decoration: none;
+        margin-right: 50px;
+        font-size: 20px;
+        color: white;
+        text-transform: uppercase;
+    }
+
+    .navbar-expand-lg .navbar-nav a:focus{
+        border: 0 solid;
+        background-color: #1abc9ce6;
+        padding: 0px 10px;
+        border-radius: 5px;
+    }
+
+    .main-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* make any direct section inside main expand to fill available space
+       so the hero/background covers the area and no white gap appears */
+    .main-content > section {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main-content > section .home-contant,
+    .main-content > section .about-contant,
+    .main-content > section .contact,
+    .main-content > section .portfolio {
+        flex: 1;
+    }
+
+    /* root wrapper for layout to ensure footer sticks to bottom when content is short */
+    .app-root{
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    .total-footer{
+        width: 100%;
+        flex-shrink: 0;
+    }
+
+

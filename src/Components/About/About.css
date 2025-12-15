@@ -1,0 +1,66 @@
+.about-contant{
+    background-color: #1abc9c;
+}
+.about-contant::after{
+        content: "";
+        background-color: white;
+        position: absolute;
+        width: 120px;
+        height: 3px;
+        top: 18%;
+        left: 11%;
+    }
+
+    .about-contant i::after{
+        content: "";
+        background-color: white;
+        position: absolute;
+        width: 120px;
+        height: 3px;
+        top: 18%;
+        right: 11%;
+    }
+
+    @media screen and (min-width: 768px){
+        .about-contant::after{
+            top: 34%;
+            left: 30%;
+        }
+        .about-contant i::after{
+            top: 34%;
+            right: 30%;
+        }
+    }
+
+    @media screen and (min-width: 820px){
+        .about-contant::after{
+            top: 36%;
+            left: 30%;
+        }
+        .about-contant i::after{
+            top: 36%;
+            right: 30%;
+        }
+    }
+
+    @media screen and (min-width: 1024px){
+        .about-contant::after{
+            top: 41%;
+            left: 34%;
+        }
+        .about-contant i::after{
+            top: 41%;
+            right: 34%;
+        }
+    }
+
+    @media screen and (min-width: 1200px){
+        .about-contant::after{
+            top: 35%;
+            left: 40%;
+        }
+        .about-contant i::after{
+            top: 35%;
+            right: 40%;
+        }
+    }

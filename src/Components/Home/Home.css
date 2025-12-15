@@ -1,0 +1,66 @@
+.home-contant{
+    background-color: #1abc9c;
+}
+.home-contant::after{
+        content: "";
+        background-color: white;
+        position: absolute;
+        width: 120px;
+        height: 3px;
+        top: 55%;
+        left: 14%;
+    }
+
+    .home-contant i::after{
+        content: "";
+        background-color: white;
+        position: absolute;
+        width: 120px;
+        height: 3px;
+        top: 55%;
+        right: 14%;
+    }
+
+    @media screen and (min-width: 768px){
+        .home-contant::after{
+            top: 55%;
+            left: 30%;
+        }
+        .home-contant i::after{
+            top: 55%;
+            right: 30%;
+        }
+    }
+
+    @media screen and (min-width: 820px){
+        .home-contant::after{
+            top: 54%;
+            left: 32%;
+        }
+        .home-contant i::after{
+            top: 54%;
+            right: 32%;
+        }
+    }
+
+    @media screen and (min-width: 1024px){
+        .home-contant::after{
+            top: 56%;
+            left: 35%;
+        }
+        .home-contant i::after{
+            top: 56%;
+            right: 35%;
+        }
+    }
+
+    @media screen and (min-width: 1200px){
+        .home-contant::after{
+            top: 70%;
+            left: 40%;
+        }
+        .home-contant i::after{
+            top: 70%;
+            right: 40%;
+        }
+    }

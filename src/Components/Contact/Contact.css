@@ -1,0 +1,60 @@
+.contact{
+    .text::after{
+        content: "";
+        background-color: #1a252f;
+        position: absolute;
+        width: 120px;
+        height: 3px;
+        top: 82%;
+        left: 11%;
+    }
+
+    .text i::after{
+        content: "";
+        background-color: #1a252f;
+        position: absolute;
+        width: 120px;
+        height: 3px;
+        top: 82%;
+        right: 11%;
+    }
+    h2{
+        color: #1a252f;
+    }
+    .text i{
+        color: #1a252f;
+    }
+    .form{
+       lable{
+        color: #1abc9c;
+       }
+    }
+}
+.text-start{
+    color: #1abc9c;
+}
+
+@media screen and (min-width: 768px){
+    .contact .text::after{
+        left: 28%;
+    }
+    .contact .text i::after{
+        right: 28%;
+    }
+}
+@media screen and (min-width: 1024px){
+    .contact .text::after{
+        left: 34%;
+    }
+    .contact .text i::after{
+        right: 34%;
+    }
+}
+@media screen and (min-width: 1200px){
+    .contact .text::after{
+        left: 38%;
+    }
+    .contact .text i::after{
+        right: 38%;
+    }
+}

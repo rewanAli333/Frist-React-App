@@ -1,0 +1,63 @@
+.portfolio-text::after{
+        content: "";
+        background-color: #1a252f;
+        position: absolute;
+        width: 120px;
+        height: 3px;
+        top: 77%;
+        left: 11%;
+    }
+
+    .portfolio-text i::after{
+        content: "";
+        background-color: #1a252f;
+        position: absolute;
+        width: 120px;
+        height: 3px;
+        top: 77%;
+        right: 11%;
+    }
+
+    .card-layer{
+        background-color: #1abc9ce6;
+        visibility: hidden;
+        transition: all 0.6s ease-in;
+    }
+    .total-card:hover .card-layer{
+        visibility: visible;
+    }
+
+    .circl{
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+        font-size: 90px;
+        font-weight: 600;
+    }
+
+    @media screen and (min-width: 768px){
+        .portfolio-text::after{
+            left: 29%;
+        }
+        .portfolio-text i::after{
+            right: 29%;
+        }
+    }
+
+    @media screen and (min-width: 1024px){
+        .portfolio-text::after{
+            left: 34%;
+        }
+        .portfolio-text i::after{
+            right: 34%;
+        }
+    }
+
+    @media screen and (min-width: 1200px){
+        .portfolio-text::after{
+            left: 38%;
+        }
+        .portfolio-text i::after{
+            right: 38%;
+        }
+    }
